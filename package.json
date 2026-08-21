@@ -1,0 +1,22 @@
+{
+  "name": "simple-api-http",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev" : "node api.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/matin33belike/simple-api-http.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/matin33belike/simple-api-http/issues"
+  },
+  "homepage": "https://github.com/matin33belike/simple-api-http#readme"
+}
